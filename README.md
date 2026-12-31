@@ -48,10 +48,10 @@ footer{text-align:center;color:#ad7c91;font-size:12px;padding:22px}
 <div class="eyebrow">03 · Little moments, big feelings</div><div class="emoji">📷</div><h2>Every picture has a piece of my heart.</h2>
 <p>Our smiles, our silly moments, the days I wish I could relive. Add your photos to these frames before sharing the website.</p>
 <div class="gallery">
-<label class="photo"><span>Our first memory</span><input type="file" accept="image/*" onchange="previewPhoto(this)"></label>
-<label class="photo"><span>Your favourite picture</span><input type="file" accept="image/*" onchange="previewPhoto(this)"></label>
-<label class="photo"><span>A moment I adore</span><input type="file" accept="image/*" onchange="previewPhoto(this)"></label>
-<label class="photo"><span>Just you & me</span><input type="file" accept="image/*" onchange="previewPhoto(this)"></label>
+<label class="photo"><span>Our first memory</span><input type="file" accept="image/memory1.jpeg*" onchange="previewPhoto(this)"></label>
+<label class="photo"><span>Your favourite picture</span><input type="file" accept="image/memory2.jpeg*" onchange="previewPhoto(this)"></label>
+<label class="photo"><span>A moment I adore</span><input type="file" accept="image/memory3.jpeg*" onchange="previewPhoto(this)"></label>
+<label class="photo"><span>Just you & me</span><input type="file" accept="image/memory4.jpeg*" onchange="previewPhoto(this)"></label>
 </div><p class="hint">Photo picker is for preview on your device. To show the same photos to Rutuja online, follow the photo-upload guide provided with this file.</p>
 <button class="btn" onclick="next()">One more memory, please 🥹</button>
 </section>
